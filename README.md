@@ -128,6 +128,11 @@ int main() {
     WSACleanup();
     return 0;
 }
+
+}
+# OUTPUT 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bc50a773-ff23-4c95-86f2-5e7b70b1918a" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 104722" src="https://github.com/user-attachments/assets/9eede045-5be5-4654-be9f-b4dc96265017" />
     
 ## 🎯 RESULT
 Thus, a socket program was successfully written to transfer data between client and server, and its performance was studied.
